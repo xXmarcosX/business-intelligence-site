@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Interativo de Business Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+
+</head>
+
+<body class="antialiased">
+
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-xl font-bold text-gray-800">Business Intelligence</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#fundamentos"
+                            class="nav-link text-gray-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-transparent">Fundamentos</a>
+                        <a href="#processos"
+                            class="nav-link text-gray-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-transparent">Processos</a>
+                        <a href="#ferramentas"
+                            class="nav-link text-gray-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-transparent">Ferramentas</a>
+                        <a href="#beneficios"
+                            class="nav-link text-gray-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-transparent">Benefícios</a>
+                        <a href="#carreiras"
+                            class="nav-link text-gray-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-transparent">Carreiras</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                        <span class="sr-only">Abrir menu principal</span>
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <a href="#fundamentos"
+                        class="nav-link text-gray-600 block px-3 py-2 rounded-md text-base font-medium">Fundamentos</a>
+                    <a href="#processos"
+                        class="nav-link text-gray-600 block px-3 py-2 rounded-md text-base font-medium">Processos</a>
+                    <a href="#ferramentas"
+                        class="nav-link text-gray-600 block px-3 py-2 rounded-md text-base font-medium">Ferramentas</a>
+                    <a href="#beneficios"
+                        class="nav-link text-gray-600 block px-3 py-2 rounded-md text-base font-medium">Benefícios</a>
+                    <a href="#carreiras"
+                        class="nav-link text-gray-600 block px-3 py-2 rounded-md text-base font-medium">Carreiras</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+
+        <section id="fundamentos" class="scroll-mt-20 mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Fundamentos e Conceitos Essenciais</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12">Business Intelligence (BI) refere-se ao
+                processo de coleta, organização, análise, compartilhamento e monitoramento de informações que oferecem
+                suporte à gestão de negócios. É um conjunto de teorias, metodologias e tecnologias que transformam dados
+                brutos em informações significativas e úteis para a tomada de decisões estratégicas. Explore os pilares
+                que sustentam o BI.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:-translate-y-1">
+                    <div class="text-4xl mb-4">🗃️</div>
+                    <h3 class="text-xl font-semibold mb-2">Data Warehouse</h3>
+                    <p class="text-gray-600">Um repositório central de dados integrados de uma ou mais fontes distintas.
+                        Armazena dados históricos e atuais em um único local para criar relatórios e análises.</p>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:-translate-y-1">
+                    <div class="text-4xl mb-4">🔄</div>
+                    <h3 class="text-xl font-semibold mb-2">ETL (Extract, Transform, Load)</h3>
+                    <p class="text-gray-600">Processo que extrai dados de fontes externas, os transforma para atender às
+                        necessidades operacionais e os carrega no Data Warehouse de destino.</p>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:-translate-y-1">
+                    <div class="text-4xl mb-4">🧩</div>
+                    <h3 class="text-xl font-semibold mb-2">OLAP (Online Analytical Processing)</h3>
+                    <p class="text-gray-600">Tecnologia que permite a análise multidimensional de dados, possibilitando
+                        que os usuários explorem os dados de diferentes perspectivas para extrair insights complexos.
+                    </p>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:-translate-y-1">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-semibold mb-2">Visualização de Dados</h3>
+                    <p class="text-gray-600">A apresentação gráfica de informações e dados. Usando elementos visuais
+                        como gráficos e mapas, as ferramentas de visualização facilitam a identificação de tendências e
+                        padrões.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="processos" class="scroll-mt-20 mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Processos e Etapas de um Projeto de BI</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12">A implementação de uma solução de Business
+                Intelligence é um projeto estratégico que segue um ciclo de vida bem definido. Desde o planejamento
+                inicial até a entrega dos relatórios, cada etapa é crucial para garantir que a solução atenda às
+                necessidades do negócio e gere valor real. Passe o mouse sobre cada etapa para ver os detalhes.</p>
+            <div class="relative mt-12">
+                <div class="hidden sm:block absolute top-1/2 left-0 w-full h-0.5 bg-blue-200 -translate-y-1/2"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 relative">
+                    <div class="process-step bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500 text-center">
+                        <div class="text-2xl font-bold text-blue-500 mb-2">1</div>
+                        <h3 class="font-semibold">Planejamento e Requisitos</h3>
+                        <p class="text-sm text-gray-600 mt-2">Definição dos objetivos, escopo, KPIs e levantamento das
+                            necessidades dos usuários de negócio.</p>
+                    </div>
+                    <div class="process-step bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500 text-center">
+                        <div class="text-2xl font-bold text-blue-500 mb-2">2</div>
+                        <h3 class="font-semibold">Coleta e ETL</h3>
+                        <p class="text-sm text-gray-600 mt-2">Extração de dados de diversas fontes (ERP, CRM, etc.),
+                            transformação e limpeza, e carga no Data Warehouse.</p>
+                    </div>
+                    <div class="process-step bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500 text-center">
+                        <div class="text-2xl font-bold text-blue-500 mb-2">3</div>
+                        <h3 class="font-semibold">Modelagem de Dados</h3>
+                        <p class="text-sm text-gray-600 mt-2">Organização dos dados em modelos (ex: Star Schema) para
+                            otimizar consultas e análises.</p>
+                    </div>
+                    <div class="process-step bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500 text-center">
+                        <div class="text-2xl font-bold text-blue-500 mb-2">4</div>
+                        <h3 class="font-semibold">Análise e Visualização</h3>
+                        <p class="text-sm text-gray-600 mt-2">Criação de dashboards, relatórios e visualizações
+                            interativas para explorar os dados.</p>
+                    </div>
+                    <div class="process-step bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500 text-center">
+                        <div class="text-2xl font-bold text-blue-500 mb-2">5</div>
+                        <h3 class="font-semibold">Distribuição e Manutenção</h3>
+                        <p class="text-sm text-gray-600 mt-2">Disponibilização dos relatórios para os usuários finais e
+                            monitoramento contínuo da solução.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ferramentas" class="scroll-mt-20 mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Ferramentas e Tecnologias de BI</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12">O mercado de BI oferece uma vasta gama de
+                ferramentas, desde plataformas completas até soluções de nicho. A escolha correta depende das
+                necessidades específicas da empresa, da infraestrutura existente e do nível de habilidade dos usuários.
+                Abaixo, veja um comparativo de popularidade e algumas das principais tecnologias do setor.</p>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-semibold mb-4 text-center">Popularidade das Ferramentas de BI (Mercado
+                    Corporativo)</h3>
+                <div class="chart-container">
+                    <canvas id="ferramentasChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="beneficios" class="scroll-mt-20 mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Benefícios e Aplicações</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12">A adoção de Business Intelligence transcende a
+                simples análise de dados, gerando impactos estratégicos e operacionais significativos. Empresas que
+                utilizam BI conseguem uma vantagem competitiva ao tomar decisões mais rápidas e bem-fundamentadas,
+                otimizar processos e entender profundamente seus clientes e mercados.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-center">Principais Benefícios Percebidos</h3>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="beneficiosChart"></canvas>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md flex items-start space-x-4">
+                        <span class="text-3xl">🎯</span>
+                        <div>
+                            <h4 class="font-semibold text-lg">Decisões Assertivas</h4>
+                            <p class="text-gray-600">Reduz a incerteza e o risco ao basear decisões em dados concretos e
+                                análises preditivas, em vez de intuição.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md flex items-start space-x-4">
+                        <span class="text-3xl">⚙️</span>
+                        <div>
+                            <h4 class="font-semibold text-lg">Eficiência Operacional</h4>
+                            <p class="text-gray-600">Identifica gargalos, otimiza a alocação de recursos e automatiza a
+                                geração de relatórios, liberando tempo para análises estratégicas.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md flex items-start space-x-4">
+                        <span class="text-3xl">📈</span>
+                        <div>
+                            <h4 class="font-semibold text-lg">Vantagem Competitiva</h4>
+                            <p class="text-gray-600">Permite uma resposta mais rápida às mudanças de mercado,
+                                identificação de novas oportunidades e um profundo conhecimento do cliente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="carreiras" class="scroll-mt-20">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Perfis Profissionais e Carreiras em BI</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12">A área de Business Intelligence é composta por
+                diversos profissionais com habilidades complementares, que trabalham juntos para transformar dados em
+                inteligência de negócio. Desde a engenharia de dados até a análise estratégica, existem múltiplos
+                caminhos de carreira. Explore os perfis mais comuns e as competências chave para cada um.</p>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="mb-6 border-b border-gray-200">
+                    <nav class="flex flex-wrap -mb-px gap-8" id="career-tabs">
+                        <button data-target="analista"
+                            class="tab active whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm rounded-t-lg w-36">Analista
+                            de BI</button>
+                        <button data-target="engenheiro"
+                            class="tab whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm rounded-t-lg w-42">Engenheiro
+                            de Dados</button>
+                        <button data-target="arquiteto"
+                            class="tab whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm rounded-t-lg w-36">Arquiteto
+                            de BI</button>
+                        <button data-target="consultor"
+                            class="tab whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm rounded-t-lg w-36">Consultor
+                            de BI</button>
+                    </nav>
+                </div>
+                <div id="career-content" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div id="career-text">
+                    </div>
+                    <div>
+                        <div class="chart-container h-80 md:h-96">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
